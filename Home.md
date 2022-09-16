@@ -1,6 +1,6 @@
 Welcome to the dinosaur-game-using-python wiki!
 # Your most familier game DINO is back with new features and more thrill.
-## Now offline becomes more excited and fun.
+## Now getting offline becomes more excited and fun.
 ### Lets try the game.
 
 
